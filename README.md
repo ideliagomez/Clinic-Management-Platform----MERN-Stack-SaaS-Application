@@ -63,5 +63,3 @@ README.md
 package.json
 ```
 
-**Your Name**
-Full Stack Developer
