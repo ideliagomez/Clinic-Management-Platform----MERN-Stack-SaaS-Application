@@ -56,7 +56,7 @@ const Sidebar = () => {
                             <StethoscopeIcon className='text-white size-5'/>
                         </div>
                         <div>
-                            <p className='font-semibold text-[13px] text-white tracking-wide'>MediCitas</p>
+                            <p className='font-semibold text-[13px] text-white tracking-wide'>Medical</p>
                             <p className='text-[10px] text-teal-300 font-medium'>Clinic System</p>
                         </div>
                     </div>

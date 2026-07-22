@@ -33,6 +33,7 @@ const Dashboard = () => {
         totalRevenue: 0
     })
     const [recentAppointments, setRecentAppointments] = useState([])
+    const [allAppointments, setAllAppointments] = useState([]) // New state for all appointments
     const [loading, setLoading] = useState(true)
 
     useEffect(() => {
@@ -53,6 +54,9 @@ const Dashboard = () => {
             const appointments = appointmentsRes.data
             const cancellations = cancellationsRes.data
             const invoices = invoicesRes.data
+
+            // Store all appointments for the chart
+            setAllAppointments(appointments)
 
             // Stats
             const today = new Date().toISOString().split('T')[0]
@@ -96,15 +100,16 @@ const Dashboard = () => {
         }
     }
 
+    // Use allAppointments instead of recentAppointments
     const doughnutChartData = {
         labels: ['Attended', 'In Progress', 'Scheduled', 'Cancelled'],
         datasets: [
             {
                 data: [
-                    recentAppointments.filter(a => a.status === 'ATTENDED' || a.status === 'COMPLETED').length,
-                    recentAppointments.filter(a => a.status === 'IN_PROGRESS').length,
-                    recentAppointments.filter(a => a.status === 'SCHEDULED').length,
-                    recentAppointments.filter(a => a.status === 'CANCELLED' || a.status === 'MISSED').length,
+                    allAppointments.filter(a => a.status === 'ATTENDED' || a.status === 'COMPLETED').length,
+                    allAppointments.filter(a => a.status === 'IN_PROGRESS').length,
+                    allAppointments.filter(a => a.status === 'SCHEDULED').length,
+                    allAppointments.filter(a => a.status === 'CANCELLED' || a.status === 'MISSED').length,
                 ],
                 backgroundColor: [
                     'rgba(16, 185, 129, 0.8)',
