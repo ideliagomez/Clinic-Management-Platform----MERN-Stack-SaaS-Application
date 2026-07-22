@@ -1,0 +1,155 @@
+# ============================================================
+# 1. DEPENDENCIES & PACKAGE MANAGERS
+# ============================================================
+node_modules/
+client/node_modules/
+server/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnp/
+.pnp.js
+
+# ============================================================
+# 2. ENVIRONMENT VARIABLES (Sensitive Data)
+# ============================================================
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+.env.staging
+.env.*.local
+
+# ============================================================
+# 3. DATABASE SEED FILES (Development Only)
+# ============================================================
+dev/
+dev/seed.js
+dev/seedUsers.js
+seedPatientsAndAppointments.js
+seedInvoicesAndCancellations.js
+seedAdmin.js
+*.seed.js
+seed-data/
+seeds/
+*.seed.json
+
+# ============================================================
+# 4. BUILD & DISTRIBUTION FILES
+# ============================================================
+dist/
+dist-ssr/
+build/
+client/build/
+server/dist/
+out/
+.next/
+.nuxt/
+.cache/
+
+# ============================================================
+# 5. LOGS
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================================
+# 6. OPERATING SYSTEM FILES
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# 7. IDE & EDITOR CONFIGURATIONS
+# ============================================================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.swn
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================================
+# 8. TESTING & COVERAGE
+# ============================================================
+coverage/
+.nyc_output/
+.istanbul.out/
+*.lcov
+*.test-result
+
+# ============================================================
+# 9. CACHE & TEMPORARY FILES
+# ============================================================
+.temp/
+.tmp/
+tmp/
+*.tmp
+.cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ============================================================
+# 10. MISCELLANEOUS
+# ============================================================
+*.pem
+*.key
+*.crt
+*.p12
+*.p8
+*.cer
+*.csr
+.Dockerfile
+docker-compose.override.yml
+terraform/
+*.tfstate
+*.tfstate.backup
+
+# ============================================================
+# 11. MONGODB & DATABASE FILES
+# ============================================================
+*.sqlite
+*.db
+*.mdb
+*.ldb
+/data/
+/dump/
+*.dump
+
+# ============================================================
+# 12. DEPLOYMENT & PLATFORM SPECIFIC
+# ============================================================
+.vercel/
+.netlify/
+.heroku/
+.elasticbeanstalk/
+.aws-sam/
+
+# ============================================================
+# 13. GENERATED FILES
+# ============================================================
+*.generated.js
+*.generated.ts
+*.min.js
+*.bundle.js
+*.chunk.js
