@@ -50,7 +50,7 @@ const Settings = () => {
                         <div className="space-y-3 text-sm">
                             <div className="pb-2 border-b border-slate-100">
                                 <p className="text-slate-500 text-xs font-medium uppercase tracking-wide">Clinic Name</p>
-                                <p className="font-semibold text-slate-800 mt-1">MediCitas Clinic</p>
+                                <p className="font-semibold text-slate-800 mt-1">Medical Clinic</p>
                             </div>
                             <div className="pb-2 border-b border-slate-100">
                                 <p className="text-slate-500 text-xs font-medium uppercase tracking-wide">Total Specialties</p>

@@ -117,7 +117,7 @@ const LoginLanding = () => {
           {/* Footer */}
           <div className="mt-10 pt-6 border-t border-slate-200 text-center md:text-left">
             <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} MediCitas Clinic. All rights reserved.
+              © {new Date().getFullYear()} Medical Clinic. All rights reserved.
             </p>
             <div className="flex justify-center md:justify-start gap-4 mt-3">
               <span className="text-xs text-teal-500 hover:text-teal-600 cursor-pointer">Privacy Policy</span>

@@ -17,7 +17,7 @@ const LoginLeftSide = () => {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-teal-400/10 rounded-full blur-3xl">
         </div>
         
-        {/* Grid Pattern Overlay - Versión simplificada sin SVG problemático */}
+        {/* Grid Pattern Overlay */}
         <div className="absolute inset-0 opacity-50" 
              style={{
                backgroundImage: `radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px)`,
@@ -31,7 +31,7 @@ const LoginLeftSide = () => {
                 <div className="w-10 h-10 rounded-xl bg-white/10 backdrop-blur-sm flex items-center justify-center border border-white/20">
                     <StethoscopeIcon size={20} className="text-teal-300" />
                 </div>
-                <span className="text-white/80 text-sm font-medium tracking-wide">MediCitas Clinic</span>
+                <span className="text-white/80 text-sm font-medium tracking-wide">Medical Clinic</span>
             </div>
 
             {/* Main Title */}
